@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Designing Myself: The “Perfect” Book | Ethan Hartzenberg</title>
+<meta name="description" content="A UX case study disguised as a physical artefact: designing and hand-binding a book from scratch.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pastyhippo-play.github.io/projects/book.html">
+<meta property="og:title" content="Designing Myself | Ethan Hartzenberg">
+<meta property="og:description" content="A UX case study disguised as a physical artefact.">
+<meta property="og:image" content="https://pastyhippo-play.github.io/assets/thumb-book.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amatica+SC:wght@700&family=EB+Garamond:ital@0;1&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=array@400&f[]=clash-display@600&display=swap">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body class="cs light book">
+<div class="cs-progress" aria-hidden="true"></div>
+<div class="page">
+  <nav class="nav" aria-label="Main">
+    <a class="logo array" href="../">E.H.</a>
+    <ul>
+      <li><a href="../#work">Work</a></li>
+      <li><a href="../#about">About</a></li>
+      <li><a href="../#contact">Contact</a></li>
+      <li><a href="../assets/resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+    </ul>
+  </nav>
+
+  <header class="cs-hero hero" id="top">
+    <p class="cs-kicker label">Case study · Book design</p>
+    <h1 class="title">Designing Myself</h1>
+    <p class="cs-lede">For this project I wanted to design something tactile, something permanent, something you can’t close with a click. So I designed a book from scratch, and treated it like any UX project: research first, listen deeply, test ideas and stay human.</p>
+    <ul class="cs-meta">
+      <li class="label">Designer <strong>Ethan Hartzenberg</strong></li>
+      <li class="label">Scope <strong>Survey research, format, binding, paper, typography, cover, layout, hand binding</strong></li>
+    </ul>
+  </header>
+
+  <div class="cs-band reel" role="region" aria-label="Spreads from the finished book">
+    <div class="reel-track">
+      <img src="../assets/book/spread-judge.png" width="1227" height="622" alt="Spread: Do you judge a book by its cover? 75% of people admit to judging a book by its cover. The rest were liars.">
+      <img src="../assets/book/spread-paper.png" width="1227" height="622" alt="Spread: Creamy and textured feels right. Half of the survey group preferred slightly textured, off-white or cream paper.">
+      <img src="../assets/book/spread-hardcover.png" width="1227" height="622" alt="Spread: People enjoy hardcovers, beside a patterned pie chart. 16.7% loved leatherbound books and 25% preferred standard paperbacks.">
+      <!-- The same spreads again so the loop is seamless; empty alt keeps screen readers from hearing them twice -->
+      <img src="../assets/book/spread-judge.png" width="1227" height="622" alt="">
+      <img src="../assets/book/spread-paper.png" width="1227" height="622" alt="">
+      <img src="../assets/book/spread-hardcover.png" width="1227" height="622" alt="">
+    </div>
+  </div>
+
+  <ul class="cs-stats" aria-label="The book in numbers">
+    <li><strong>75%</strong><span>of survey respondents admit to judging a book by its cover</span></li>
+    <li><strong>Half</strong><span>preferred slightly textured, off-white or cream paper</span></li>
+    <li><strong>170gsm</strong><span>paper, sturdy enough to resist see-through and light enough to flip</span></li>
+    <li><strong>2</strong><span>typefaces: Amatica SC for headings, EB Garamond for body</span></li>
+  </ul>
+
+  <div class="cs-body">
+    <nav aria-label="Case study chapters">
+      <ol class="cs-toc">
+        <li><a href="#why">Why it exists</a></li>
+        <li><a href="#landscape">What’s out there</a></li>
+        <li><a href="#listening">Listening first</a></li>
+        <li><a href="#shaping">Shaping the book</a></li>
+        <li><a href="#ux">Always UX</a></li>
+        <li><a href="#myself">Designing myself</a></li>
+      </ol>
+    </nav>
+
+    <main class="cs-main">
+      <section class="cs-section" id="why">
+        <p class="eyebrow label">Why this book exists</p>
+        <h2 class="h2">Something you can’t close with a click</h2>
+        <p class="cs-text">It’s written for 18-year-old me, who could use some advice. This isn’t just a book to add to my portfolio. It’s about the object as much as the content: the shape, weight, paper and typography. I approached it the way I would any UX project, by starting with research, listening deeply, testing ideas and staying human.</p>
+      </section>
+
+      <section class="cs-section" id="landscape">
+        <p class="eyebrow label">What’s out there?</p>
+        <h2 class="h2">Three books, three very different experiences</h2>
+        <p class="cs-text">Before designing I needed to understand the landscape. I gathered books I admired, books that immediately grabbed my eye and books with a strong reputation. Then I ran each through a SWOT analysis, looking not only at aesthetics but at how they performed as experiences.</p>
+        <div class="cs-cards">
+          <article class="cs-card">
+            <h3>The Art of Banksy</h3><p>Large format, hardback</p>
+            <h4>Strengths</h4><ul><li>High-quality production: hardback, large format, visually impressive</li><li>Strong use of full-bleed images and high-resolution printing</li><li>Durable binding</li></ul>
+            <h4>Weaknesses</h4><ul><li>Heavy and oversized, making it less portable</li><li>Coffee-table orientation prioritises visuals over readability</li><li>Glossy paper can produce glare, reducing accessibility</li></ul>
+            <h4>Opportunities</h4><ul><li>Sets a standard for books as collectibles</li><li>Inspiring material choices</li><li>Demonstrates how construction communicates value</li></ul>
+            <h4>Threats</h4><ul><li>Luxury feel may alienate readers who prefer smaller formats</li><li>Production costs can limit accessibility</li><li>Risks being treated as decor rather than a book to be used</li></ul>
+          </article>
+          <article class="cs-card">
+            <h3>Dungeon Crawler Carl</h3><p>Hardcover with dust cover</p>
+            <h4>Strengths</h4><ul><li>Built to last: hardcover binding with dust cover</li><li>Bold use of colour and typography</li><li>Widely available through most booksellers</li></ul>
+            <h4>Weaknesses</h4><ul><li>Large and heavy format sacrifices portability</li><li>Dust cover prone to creases and wear and tear</li></ul>
+            <h4>Opportunities</h4><ul><li>Serves as a collector’s item for fans of the series</li><li>Sets expectations for high-quality print editions in niche genres</li><li>Visual intensity of the cover could lend itself well to full-colour spreads</li></ul>
+            <h4>Threats</h4><ul><li>The book’s size and high production cost may limit accessibility</li><li>Physical fragility: may show wear and tear quickly</li></ul>
+          </article>
+          <article class="cs-card">
+            <h3>East of Eden</h3><p>Standard paperback</p>
+            <h4>Strengths</h4><ul><li>Lightweight and portable, made to carry anywhere</li><li>Affordable, mass-market copy</li><li>Standard paperback sizing feels familiar</li></ul>
+            <h4>Weaknesses</h4><ul><li>Perfect binding is less durable and prone to wear over time</li><li>Thinner paper results in some transparency and decreased quality</li><li>Design prioritises practicality over aesthetic distinction</li></ul>
+            <h4>Opportunities</h4><ul><li>Its simplicity makes it a great baseline to show how material choices can elevate the reader’s experience</li><li>The familiar format could act as a contrast point, letting creative treatments shine</li></ul>
+            <h4>Threats</h4><ul><li>Because it is inexpensive, readers may see it as disposable</li><li>Its everyday design risks blending into the background</li><li>Competing editions with richer, sturdier materials may overshadow its perceived value</li></ul>
+          </article>
+        </div>
+        <p class="cs-text">Looking at these books side by side, I noticed how construction defines experience. Banksy is striking but heavy, more an object to admire than to read. Dungeon Crawler Carl feels like a collector’s item, though its size makes it difficult to read for long periods. East of Eden is the opposite: light and portable, but forgettable as an object.</p>
+        <div class="cs-found"><p class="label">What I found</p><p>Materials and format aren’t just practical choices. They shape how a book is valued, remembered and used. The task was a balance: durable, inviting and unmistakably mine.</p></div>
+      </section>
+
+      <section class="cs-section" id="listening">
+        <p class="eyebrow label">Listening first</p>
+        <h2 class="h2">What people want from a book</h2>
+        <p class="cs-text">Like any other UX project, I needed to do some research. I ran a survey to learn what people actually want from a book, not just what looks nice on a bookshelf.</p>
+        <div class="cs-block">
+          <h3 class="cs-sub">The numbers</h3>
+          <!-- Picture-book data pages, drawn in the same bold black-and-white language as the book's own spreads -->
+          <svg class="pb-defs" aria-hidden="true" focusable="false">
+            <defs>
+              <pattern id="pb-dots" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#fff"/><circle cx="6" cy="6" r="3.6" fill="#0a0a0a"/></pattern>
+              <pattern id="pb-stripes" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><rect width="2.5" height="8" fill="#0a0a0a"/></pattern>
+              <symbol id="pb-book" viewBox="0 0 40 52"><path d="M7 2h31v48H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z"/></symbol>
+              <symbol id="pb-person" viewBox="0 0 24 52"><circle cx="12" cy="6" r="6"/><path d="M3 17a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v15h-4v18h-4V36h-2v14H7V32H3z"/></symbol>
+            </defs>
+          </svg>
+          <div class="pb-grid">
+            <article class="pb-page dark wide">
+              <h4>Do you judge a book by its cover?</h4>
+              <svg class="pb-icons" viewBox="0 0 196 58" role="img" aria-label="Three of four books filled in: 75% judge a book by its cover">
+                <use href="#pb-book" x="0" width="44" height="58"/><use href="#pb-book" x="50" width="44" height="58"/><use href="#pb-book" x="100" width="44" height="58"/><use class="off" href="#pb-book" x="150" width="44" height="58"/>
+              </svg>
+              <div class="pb-note"><p>75% of people admit to judging a book by its cover.</p><p class="pb-aside">The rest were liars.</p></div>
+            </article>
+            <article class="pb-page">
+              <h4>Creamy and textured feels right</h4>
+              <svg class="pb-icons" viewBox="0 0 166 58" role="img" aria-label="Three of six people highlighted: half preferred textured, cream paper">
+                <use href="#pb-person" x="0" width="26" height="58"/><use href="#pb-person" x="28" width="26" height="58"/><use href="#pb-person" x="56" width="26" height="58"/><use class="soft" href="#pb-person" x="84" width="26" height="58"/><use class="soft" href="#pb-person" x="112" width="26" height="58"/><use class="soft" href="#pb-person" x="140" width="26" height="58"/>
+              </svg>
+              <div class="pb-note"><p>Half preferred slightly textured, off-white or cream paper. Only one person voted for thin, lightweight paper.</p></div>
+            </article>
+            <article class="pb-page">
+              <h4>Serif wins the readability test</h4>
+              <div class="pb-pie">
+                <svg viewBox="0 0 210 210" role="img" aria-label="Pie chart: half enjoy serif fonts most, a sixth find sans serif easiest, a sixth prefer slab serif, a sixth didn't care">
+                  <circle cx="110" cy="110" r="92" fill="#0a0a0a"/>
+                  <g stroke="#0a0a0a" stroke-width="3" stroke-linejoin="round">
+                    <path d="M100 100L100 10A90 90 0 0 1 100 190Z" fill="url(#pb-dots)"/>
+                    <path d="M100 100L100 190A90 90 0 0 1 22.06 145Z" fill="url(#pb-stripes)"/>
+                    <path d="M100 100L22.06 145A90 90 0 0 1 22.06 55Z" fill="#d9d9d9"/>
+                    <path d="M100 100L22.06 55A90 90 0 0 1 100 10Z" fill="#fff"/>
+                  </g>
+                </svg>
+                <ul class="pb-legend">
+                  <li><span class="sw dots"></span>Serif, half</li>
+                  <li><span class="sw stripes"></span>Sans serif, a sixth</li>
+                  <li><span class="sw grey"></span>Slab serif, a sixth</li>
+                  <li><span class="sw white"></span>Didn’t care, a sixth</li>
+                </ul>
+              </div>
+              <div class="pb-note"><p>Serif feels the most “book-ish”.</p></div>
+            </article>
+            <article class="pb-page">
+              <h4>People enjoy hardcovers</h4>
+              <svg class="pb-icons" viewBox="0 0 196 58" role="img" aria-label="One of four books striped: 25% preferred a standard paperback">
+                <use class="stripes" href="#pb-book" x="0" width="44" height="58"/><use href="#pb-book" x="50" width="44" height="58"/><use href="#pb-book" x="100" width="44" height="58"/><use href="#pb-book" x="150" width="44" height="58"/>
+              </svg>
+              <svg class="pb-icons" viewBox="0 0 296 58" role="img" aria-label="One of six books dotted: 16.7% loved leatherbound books">
+                <use class="dots" href="#pb-book" x="0" width="44" height="58"/><use href="#pb-book" x="50" width="44" height="58"/><use href="#pb-book" x="100" width="44" height="58"/><use href="#pb-book" x="150" width="44" height="58"/><use href="#pb-book" x="200" width="44" height="58"/><use href="#pb-book" x="250" width="44" height="58"/>
+              </svg>
+              <div class="pb-note"><p>25% preferred a standard paperback over a hardcover, and 16.7% loved the feel of leatherbound books.</p></div>
+            </article>
+            <article class="pb-page">
+              <h4>Weight doesn’t weigh in</h4>
+              <svg class="pb-icons" viewBox="0 0 196 58" role="img" aria-label="One filled book among four: a quarter prefer heavier books">
+                <use href="#pb-book" x="0" width="44" height="58"/><use class="off" href="#pb-book" x="50" width="44" height="58"/><use class="off" href="#pb-book" x="100" width="44" height="58"/><use class="off" href="#pb-book" x="150" width="44" height="58"/>
+              </svg>
+              <div class="pb-note"><p>A quarter prefer heavier books because they feel more substantial. Most didn’t care, as long as the book delivered.</p></div>
+            </article>
+          </div>
+        </div>
+        <div class="cs-block">
+          <h3 class="cs-sub">What people said</h3>
+          <div class="cs-cards">
+            <article class="cs-card"><h3>People enjoy hardcovers</h3><p>The majority enjoyed holding a hardcover book, but weren’t bothered by what material it was finished in.</p></article>
+            <article class="cs-card"><h3>Creamy and textured feels right</h3><p>Half preferred slightly textured, off-white or cream paper. Only one person voted for thin, lightweight paper.</p></article>
+            <article class="cs-card"><h3>Serif wins the readability test</h3><p>Half enjoyed reading serif fonts the most because it feels the most “book-ish”. A sixth found sans serif easiest, a sixth preferred slab serif and a sixth didn’t care.</p></article>
+            <article class="cs-card"><h3>Size does matter</h3><p>More than half preferred reading text at a medium size, between 10 and 12pt. Medium-sized hardcovers struck the best balance: substantial but not unwieldy.</p></article>
+            <article class="cs-card"><h3>Durability beats glue</h3><p>Sewn binding won over perfect binding, with readers appreciating the quality and durability it brings.</p></article>
+            <article class="cs-card"><h3>Not everyone needs flat</h3><p>While some loved books that lay flat, many didn’t mind holding them open if the overall design delivered.</p></article>
+            <article class="cs-card"><h3>Keep it pristine</h3><p>Most preferred keeping their books clean, treating margins as sacred rather than scribble space.</p></article>
+            <article class="cs-card"><h3>Weight doesn’t weigh in</h3><p>A quarter preferred heavier books because they feel more substantial. A couple liked lightweight books for portability. Most didn’t care, as long as the book delivered.</p></article>
+            <article class="cs-card"><h3>Do you judge a book by its cover?</h3><p>75% admit to judging a book by its cover. The rest were liars.</p></article>
+          </div>
+        </div>
+        <div class="cs-found"><p class="label">What I found</p><p>People value books that feel worth keeping. Hardcovers that endure, paper with warmth and texture, type that is easy on the eyes and covers that draw the eye and speak honestly. The answers were always there. I just had to ask.</p></div>
+      </section>
+
+      <section class="cs-section" id="shaping">
+        <p class="eyebrow label">Shaping the book</p>
+        <h2 class="h2">A compass, not a map</h2>
+        <p class="cs-text">After listening, the real work began: turning what I had gathered into something tangible. The survey gave me a compass, but not a map, and that was intentional. I wanted the research to guide me while leaving room for my own design.</p>
+        <div class="cs-split">
+          <div class="cs-block">
+            <h3 class="cs-sub">The first big decision: format</h3>
+            <p class="cs-text">While many readers leaned towards the classic medium-sized hardcover, I chose something different. A square format: unconventional, slightly playful, but distinctly mine.</p>
+          </div>
+          <p class="cs-big-quote" style="text-align:center">1 : 1</p>
+        </div>
+        <div class="cs-block">
+          <h3 class="cs-sub">Decisions, decisions</h3>
+          <div class="cs-cards four">
+            <article class="cs-card"><h3>Binding</h3><p>Sewn, a nod to the survey’s clear preference for durability.</p></article>
+            <article class="cs-card"><h3>Paper</h3><p>Some texture, warm to the touch rather than clinical or glossy.</p></article>
+            <article class="cs-card"><h3>Typography</h3><p>Serif for body text for readability and familiarity. Headings may experiment with more contemporary typefaces for contrast and personality.</p></article>
+            <article class="cs-card"><h3>Cover</h3><p>More than decoration. Treated as an interface: the first point of interaction, simple, tactile and designed to spark curiosity.</p></article>
+          </div>
+        </div>
+        <div class="cs-block">
+          <h3 class="cs-sub">The stuff of stories</h3>
+          <p class="cs-text">Every design choice carries weight, and in a physical book that weight is literal. The materials aren’t just aesthetic or functional. They are part of the story the book tells.</p>
+          <div class="cs-cards two">
+            <article class="cs-card"><h3>Sewn binding with wax linen thread</h3><p>Durability was one of the strongest messages from the survey, so instead of perfect binding (glue) I chose a binding that will handle years of use. White wax linen thread adds strength and subtle beauty. It glides smoothly during binding, resists fraying and locks tightly in place. White was chosen deliberately: clean, understated and aligned with the minimal honesty I want the book to project.</p></article>
+            <article class="cs-card"><h3>170gsm paper</h3><p>Paper is one of the most tactile interactions a reader has with a book. At 170gsm the pages strike a balance between sturdiness and elegance: heavy enough to resist transparency and feel substantial in the hand, light enough for comfortable flipping. It invites readers to linger on each page without distraction.</p></article>
+            <article class="cs-card"><h3 class="type-amatica">Amatica SC</h3><p>For headings, a hand-drawn small-caps typeface with a human touch that brings personality. Its slightly imperfect strokes add informality, echoing my own voice as a designer and storyteller.</p></article>
+            <article class="cs-card"><h3 class="type-garamond">EB Garamond</h3><p>For body text, a serif rooted in tradition and readability. Trusted for centuries in printed works, it gives warmth, authority and a timeless rhythm: grounded, approachable and designed for extended reading without strain.</p></article>
+          </div>
+          <p class="cs-text">Together, these typefaces form a dialogue: work and play, tradition and individuality, readability and expressiveness.</p>
+        </div>
+        <div class="cs-found"><p class="label">What I found</p><p>Every choice came back to the survey. Square for personality, sewn thread for durability, 170gsm cream paper for feel, and two typefaces that make the book sound like me.</p></div>
+      </section>
+
+      <section class="cs-section" id="ux">
+        <p class="eyebrow label">This was always UX</p>
+        <h2 class="h2">No screen, same process</h2>
+        <p class="cs-text">At first glance, making a book might not look like UX design. There is no screen, no buttons to click, no wireframes or prototypes in Figma (though the book was designed entirely in Figma). But the process was familiar.</p>
+        <ol class="cs-steps four">
+          <li><strong>Research</strong>Listening to people and asking them what makes a book worth keeping.</li>
+          <li><strong>Define needs</strong>Durability, readability, texture, and covers that communicate clearly.</li>
+          <li><strong>Ideate</strong>Playing with type pairings and thinking about how the book should feel in someone’s hands.</li>
+          <li><strong>Prototype</strong>Binding mock-ups, testing layouts, flipping through spreads and iterating as I went.</li>
+        </ol>
+        <div class="cs-block">
+          <h3 class="cs-sub">Books are experiences</h3>
+          <p class="cs-text">Books, like digital products, have entry points, navigation systems, interaction patterns and accessibility concerns. A reader, just like a user, brings expectations, habits and needs.</p>
+          <div class="cs-scroll">
+            <table class="cs-table">
+              <thead><tr><th scope="col">In a digital product</th><th scope="col">In this book</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Entry point</th><td>The cover</td></tr>
+                <tr><th scope="row">Navigation system</th><td>Table of contents</td></tr>
+                <tr><th scope="row">Interaction patterns</th><td>Page turning and margin notes</td></tr>
+                <tr><th scope="row">Accessibility</th><td>Type size, contrast and paper weight</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="cs-found"><p class="label">What I found</p><p>UX doesn’t live inside a screen. It’s a way of thinking: empathy, clarity and intentionality applied to anything. I didn’t design just a book. I designed an experience of reading, holding and keeping.</p></div>
+      </section>
+
+      <section class="cs-section" id="myself">
+        <p class="eyebrow label">Designing myself</p>
+        <h2 class="h2">The book became a mirror</h2>
+        <p class="cs-text">This book began as a project, but somewhere along the way it became something more. Every decision, from choosing square pages to picking threads and typefaces, reflected back who I am as a designer. Designing isn’t just about solving problems. It’s about revealing values. In making this book, I realised mine:</p>
+        <div class="cs-cards four">
+          <article class="cs-card"><h3>Durability matters</h3><p>Because what we make should last.</p></article>
+          <article class="cs-card"><h3>Care matters</h3><p>Because the small details, even the invisible ones, still shape someone’s experience.</p></article>
+          <article class="cs-card"><h3>Playfulness matters</h3><p>Because design, like life, shouldn’t take itself too seriously.</p></article>
+          <article class="cs-card"><h3>Readability matters</h3><p>Because design should always serve clarity.</p></article>
+        </div>
+        <div class="cs-block">
+          <h3 class="cs-sub">The process as autobiography</h3>
+          <div class="cs-cards four">
+            <article class="cs-card"><h3>EB Garamond</h3><p>Speaks to my grounding in tradition and respect for what came before.</p></article>
+            <article class="cs-card"><h3>Amatica SC</h3><p>Expresses my willingness to take risks, to be informal, to show personality.</p></article>
+            <article class="cs-card"><h3>The square format</h3><p>Tells you I’m willing to break convention if it makes sense.</p></article>
+            <article class="cs-card"><h3>The sewn binding</h3><p>My promise to build things that endure.</p></article>
+          </div>
+        </div>
+        <p class="cs-text">I’ve come to believe that every designer’s real project is themselves. The products, books and screens we make are snapshots of where we are in our journey. This book is one such snapshot: a record of who I am right now, a UX designer who cares about experience, honesty and craft, whether on a screen or in the hand.</p>
+        <p class="cs-big-quote">Design is never finished when I put it down. It only comes alive when you pick it up.</p>
+      </section>
+    </main>
+  </div>
+
+  <a class="to-top" href="#top" aria-label="Back to top">↑</a>
+  <a class="cs-back" href="../#work"><span>←</span> Back to all work</a>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+<script>
+// Title types itself out as if written live; screen readers get the whole title at once.
+// Plain JS like back-to-top, so it still works if GSAP fails; skipped for reduced motion.
+const title = document.querySelector(".cs-hero .title");
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const text = title.textContent, chars = [...text].map(c => Object.assign(document.createElement("span"), { className: "ch", textContent: c }));
+  const line = document.createElement("span");
+  line.setAttribute("aria-hidden", "true"); line.append(...chars);
+  title.setAttribute("aria-label", text); title.replaceChildren(line);
+  let i = 0;
+  const type = () => {
+    chars[i - 1]?.classList.remove("at");
+    chars[i].classList.add("on", "at");
+    // A human rhythm: quick keystrokes with a little jitter, and a beat after each space
+    if (++i < chars.length) setTimeout(type, (text[i - 1] === " " ? 220 : 75) + Math.random() * 80);
+    else setTimeout(() => chars[i - 1].classList.remove("at"), 2700); // caret blinks a few times, then goes
+  };
+  setTimeout(type, 600);
+}
+// Back-to-top button appears once you are past the hero (plain JS, so it works even if GSAP fails to load)
+const toTop = document.querySelector(".to-top");
+// ...and the nav gets its backdrop once you leave the top
+const nav = document.querySelector(".nav");
+const syncScroll = () => { toTop.classList.toggle("show", scrollY > 800); nav.classList.toggle("scrolled", scrollY > 20); };
+addEventListener("scroll", syncScroll, { passive: true }); syncScroll();
+gsap.registerPlugin(ScrollTrigger);
+// Chapter rail: marks the current chapter, fills dots for chapters already read and grows the line to match
+const toc = document.querySelector(".cs-toc"), links = [...toc.querySelectorAll("a")];
+const mark = i => {
+  links.forEach((a, j) => {
+    a.classList.toggle("is-active", j === i);
+    a.classList.toggle("is-done", j < i);
+    j === i ? a.setAttribute("aria-current", "location") : a.removeAttribute("aria-current");
+  });
+  toc.style.setProperty("--p", i / (links.length - 1));
+};
+document.querySelectorAll(".cs-section[id]").forEach(s => {
+  const i = links.findIndex(a => a.hash === "#" + s.id);
+  if (i < 0) return;
+  ScrollTrigger.create({ trigger: s, start: "top 40%", end: "bottom 40%", onToggle: self => self.isActive && mark(i) });
+});
+mark(0);
+gsap.to(".cs-progress", { scaleX: 1, ease: "none", scrollTrigger: { start: 0, end: "max", scrub: true } });
+
+// Quiet motion: short fades with no overshoot, so the content leads.
+gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", () => {
+  const rise = { autoAlpha: 0, y: 20, duration: .5, ease: "power3.out", clearProps: "transform,opacity,visibility" };
+  const onScroll = el => ({ trigger: el, start: "top 88%" });
+  gsap.utils.toArray(".cs-section > :not(.cs-cards)").forEach(el => gsap.from(el, { ...rise, scrollTrigger: onScroll(el) }));
+  gsap.utils.toArray(".cs-section > .cs-cards, .cs-stats").forEach(g => gsap.from(g.children, { ...rise, stagger: .08, scrollTrigger: onScroll(g) }));
+  gsap.utils.toArray(".pb-icons").forEach(row => gsap.from(row.querySelectorAll("use"), {
+    autoAlpha: 0, y: 12, duration: .4, ease: "power3.out", stagger: .08, scrollTrigger: onScroll(row) }));
+});
+</script>
+</body>
+</html>

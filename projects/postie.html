@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Postie: AI Delivery Concierge | Ethan Hartzenberg</title>
+<meta name="description" content="Postie, an AI delivery concierge that warns customers before a delivery fails and lets them fix it in one tap.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pastyhippo-play.github.io/projects/postie.html">
+<meta property="og:title" content="Postie: AI Delivery Concierge | Ethan Hartzenberg">
+<meta property="og:description" content="Your parcel. Your control. Every time.">
+<meta property="og:image" content="https://pastyhippo-play.github.io/assets/postie/band-full.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=array@400&f[]=clash-display@600&display=swap">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body class="cs light">
+<div class="cs-progress" aria-hidden="true"></div>
+<div class="page">
+  <nav class="nav" aria-label="Main">
+    <a class="logo array" href="../">E.H.</a>
+    <ul>
+      <li><a href="../#work">Work</a></li>
+      <li><a href="../#about">About</a></li>
+      <li><a href="../#contact">Contact</a></li>
+      <li><a href="../assets/resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+    </ul>
+  </nav>
+
+  <header class="cs-hero hero" id="top">
+    <p class="cs-kicker label">University project</p>
+    <h1 class="title reglo">AI DELIVERY CONCIERGE <span class="pill cw">YOUR PARCEL. YOUR CONTROL.</span></h1>
+    <p class="cs-lede">Postie is an AI delivery concierge for Australia Post customers. It spots a delivery that is about to fail, warns the customer in plain English, and lets them fix it with one tap instead of a phone queue.</p>
+    <ul class="cs-meta">
+      <li class="label">Role <strong>Service designer</strong></li>
+      <li class="label">Context <strong>University project, Torrens University</strong></li>
+      <li class="label">Tools <strong>Figma</strong></li>
+    </ul>
+  </header>
+
+  <div class="cs-band"><img src="../assets/postie/band-full.jpg" width="1440" height="801" alt="Postie logo: the wordmark beside a gold shield holding a parcel, on a forest-green gradient"></div>
+
+  <ul class="cs-stats" aria-label="The problem in numbers">
+    <li><strong>1.4/5</strong><span>average rating across 1,598 public reviews of Australia Post’s courier service</span></li>
+    <li><strong>4,319</strong><span>complaints to the Commonwealth Ombudsman in 2021–22, 18% of everything it received</span></li>
+    <li><strong>8.5 → 2.4</strong><span>letters per household per week, 2008 compared with today. Parcels are now the business</span></li>
+    <li><strong>7.6M</strong><span>Australian households shopping online in peak periods</span></li>
+  </ul>
+
+  <div class="cs-body">
+    <nav aria-label="Case study chapters">
+      <ol class="cs-toc">
+        <li><a href="#understand">Discovery</a></li>
+        <li><a href="#define">Define</a></li>
+        <li><a href="#ideate">Ideate</a></li>
+        <li><a href="#selection">Selection</a></li>
+        <li><a href="#shape">Shape</a></li>
+        <li><a href="#propose">Propose</a></li>
+      </ol>
+    </nav>
+
+    <main class="cs-main">
+      <section class="cs-section" id="problem">
+        <p class="eyebrow label">The problem</p>
+        <h2 class="h2">Customers don’t need perfection. <em>They need to know what’s happening.</em></h2>
+        <div class="cs-cards">
+          <article class="cs-card"><h3>Parcels marked “attempted” while someone is home</h3></article>
+          <article class="cs-card"><h3>Tracking that is vague, late or wrong</h3></article>
+          <article class="cs-card"><h3>A phone queue as the only way to fix it</h3></article>
+        </div>
+        <div class="cs-block">
+          <span class="cs-tag">Root cause, via five whys</span>
+          <p class="cs-quote">Technology that cannot communicate accurate, real-time delivery information, and a digital experience that was patched, never designed.</p>
+        </div>
+      </section>
+
+      <section class="cs-section" id="understand">
+        <p class="eyebrow label">Discovery</p>
+        <h2 class="h2">The failure lives <em>at the doorstep</em></h2>
+        <p class="cs-text">We began by questioning the industry, then studied Australia Post from the outside in: who it serves, what it promises and where customers say it lets them down.</p>
+        <div class="cs-cards">
+          <article class="cs-card"><h3>8.5 to 2.4 letters</h3><p>Per household per week, 2008 compared with today. Letters are shrinking while parcels grow: over 100 million parcels were delivered in peak Christmas periods.</p></article>
+          <article class="cs-card"><h3>1.4/5 stars</h3><p>The same complaints repeat: drivers who never knock, tracking that stops updating, and support staff that are hard to reach.</p></article>
+          <article class="cs-card"><h3>3 fronts</h3><p>Delivery speed, customer experience, and pricing and logistics efficiency, as e-commerce companies such as Amazon build their own delivery networks.</p></article>
+        </div>
+        <div class="cs-block">
+          <h3 class="cs-sub">Where the mood breaks</h3>
+          <p class="cs-text">Customers start excited and stay patient through processing and tracking. Mood drops at one moment only: the delivery attempt.</p>
+          <figure class="cs-fig">
+            <ol class="cs-mood" aria-label="Customer mood at each journey stage">
+              <li><span class="bar"><span style="--h:80%"></span></span><strong>Order placed</strong>Curious, slightly excited</li>
+              <li><span class="bar"><span style="--h:52%"></span></span><strong>Processing</strong>Patient, but slightly uncertain</li>
+              <li><span class="bar"><span style="--h:69%"></span></span><strong>Tracking</strong>Anticipation and expectation</li>
+              <li class="dip"><span class="bar"><span style="--h:16%"></span></span><strong>Delivery attempt</strong>Frustration or disappointment if the attempt fails</li>
+              <li><span class="bar"><span style="--h:100%"></span></span><strong>Received</strong>Relief and satisfaction</li>
+            </ol>
+            <figcaption>Bar heights show the direction of mood in our journey map. They are illustrative, not measured data.</figcaption>
+          </figure>
+        </div>
+        <div class="cs-cards two">
+          <article class="cs-card"><h3>Sarah Johnson, 35</h3><p>Marketing coordinator and frequent online shopper. Pain: missed deliveries when she is not home, and a local post office that is hard to reach when she is working.</p></article>
+          <article class="cs-card"><h3>Juan Gonzalez, 39</h3><p>Owner of an online clothing store. Pain: shipping costs, delivery delays, and lost or damaged parcels that reflect on his business.</p></article>
+        </div>
+        <div class="cs-block">
+          <span class="cs-tag">Opportunities found</span>
+          <div class="cs-tags"><span class="cs-tag">Improved last-mile delivery</span><span class="cs-tag">A stronger digital customer experience</span><span class="cs-tag">More support for small business</span></div>
+        </div>
+      </section>
+
+      <section class="cs-section" id="define">
+        <p class="eyebrow label">Define</p>
+        <h2 class="h2">Symptoms at the doorstep, <em>causes in the code</em></h2>
+        <p class="cs-text">Three issues framed the problem: the decline of letter mail, aging technology infrastructure and last-mile delivery failures. Reviews showed drivers marking deliveries as failed even when someone is home, and parcels stuck in depots for days.</p>
+        <div class="cs-cards two">
+          <article class="cs-card">
+            <h3>Failed last-mile delivery</h3>
+            <ol>
+              <li>Why? Delivery drivers are unable to complete the delivery.</li>
+              <li>Why? The customer is not home.</li>
+              <li>Why? They are not given an accurate delivery window.</li>
+              <li>Why? There are no accurate real-time predictions.</li>
+              <li>Why? Australia Post does not provide accurate predictions.</li>
+            </ol>
+            <p><strong>Root cause:</strong> outdated technology that cannot communicate accurate real-time delivery information.</p>
+          </article>
+          <article class="cs-card">
+            <h3>Poor digital customer experience</h3>
+            <ol>
+              <li>Why? Tasks like tracking a parcel are frustrating or unclear.</li>
+              <li>Why? Platforms were patched bit by bit, leaving inconsistent interfaces and no unified user data.</li>
+              <li>Why? Core physical logistics came before digital.</li>
+              <li>Why? As a government-owned enterprise, strict financial and regulatory constraints slow digital growth.</li>
+              <li>Why? Parcel volume consumed the resources and attention needed to step back and reassess.</li>
+            </ol>
+            <p><strong>Root cause:</strong> the digital experience has been under-invested and reactively managed, rather than designed around user needs.</p>
+          </article>
+        </div>
+        <div class="cs-block">
+          <span class="cs-tag">Problem statement</span>
+          <p class="cs-big-quote">Australia Post has long been the backbone of every Australian community, but today it is losing the trust of the very customers it exists to serve.</p>
+        </div>
+        <div class="cs-cards two">
+          <article class="cs-card"><h3>Key customer needs</h3><ul><li>Track parcels accurately, in real time</li><li>Receive deliveries on the first attempt without needing to be home</li><li>Reschedule, redirect or manage a delivery instantly</li><li>Resolve issues without calling a phone line or visiting a post office</li><li>Feel confident and informed throughout the journey</li></ul></article>
+          <article class="cs-card"><h3>Key pains</h3><ul><li>Vague, outdated tracking with no sense of when a parcel will arrive</li><li>Failed first attempts with no warning, leaving a missed delivery card</li><li>No proactive communication when something goes wrong</li><li>Long phone hold times and unhelpful automated responses</li><li>Feeling powerless, as though their time does not matter</li></ul></article>
+        </div>
+      </section>
+
+      <section class="cs-section" id="ideate">
+        <p class="eyebrow label">Ideate</p>
+        <h2 class="h2">Flip the problem, <em>steal from the best</em></h2>
+        <p class="cs-text">Three exercises turned a list of complaints into a clear theme: customers do not demand perfection, they want to be informed and in control.</p>
+        <div class="cs-cards">
+          <article class="cs-card"><h3>Opposite thinking: design the worst service</h3><ul><li>Never tell the customer when the parcel is arriving</li><li>Only attempt delivery once, at the least convenient time</li><li>Leave parcels in the rain with no notification</li><li>Make the driver impossible to contact</li><li>Hide features behind multiple menus</li></ul></article>
+          <article class="cs-card"><h3>Analogy thinking: who already solved this?</h3><ul><li>Uber Eats: a live driver map, an “arriving in X minutes” countdown, two-way messaging and ratings to flag issues</li><li>Banks: one dashboard for every item, and a push notification for every status change</li><li>Airlines: proactive alerts and alternatives, so there are no surprises</li></ul></article>
+          <article class="cs-card"><h3>Brainstorm: eight ideas</h3><ul><li>Uber-Post</li><li>AI delivery concierge</li><li>Delivery robots</li><li>Smart mailbox</li><li>Communal post pod</li><li>Night delivery</li><li>Drones with QR landing zones</li></ul></article>
+        </div>
+        <div class="cs-block">
+          <span class="cs-tag">Three hot takes</span>
+          <p class="cs-quote">“Don’t try to compete with Amazon’s speed. Focus on reliability and trust.”</p>
+          <p class="cs-quote">“Speed doesn’t matter, communication does.”</p>
+          <p class="cs-quote">“Australia Post should stop trying to be a tech company. Let someone else do it.”</p>
+        </div>
+        <article class="cs-card cs-win"><h3>The theme</h3><p>Transparency and communication, customer control, and convenience when the delivery fails.</p></article>
+        <div class="cs-block">
+          <h3 class="cs-sub">Three “how might we” questions</h3>
+          <div class="cs-cards">
+            <article class="cs-card"><h3>Broad</h3><p>How might we help Australia Post rebuild customer trust by making parcel delivery more transparent, predictable and within the customer’s control?</p></article>
+            <article class="cs-card"><h3>Last-mile focused</h3><p>How might we reduce failed first-attempt deliveries by giving customers greater visibility and flexibility over when and how they receive their parcels?</p></article>
+            <article class="cs-card"><h3>Digital experience focused</h3><p>How might we redesign the digital platforms so customers can track, manage and resolve delivery issues without ever calling or visiting a post office?</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs-section" id="selection">
+        <p class="eyebrow label">Selection</p>
+        <h2 class="h2">Six ideas entered. <em>The concierge won.</em></h2>
+        <div class="cs-block">
+          <ul class="cs-bars b" aria-label="Idea scores out of 25">
+            <li>AI concierge<span class="track"><span class="fill" style="--w:92%"></span></span><time>23</time></li>
+            <li>Smart mailbox<span class="track"><span class="fill" style="--w:84%"></span></span><time>21</time></li>
+            <li>Communal pod<span class="track"><span class="fill" style="--w:80%"></span></span><time>20</time></li>
+            <li>Uber-Post<span class="track"><span class="fill" style="--w:76%"></span></span><time>19</time></li>
+            <li>Drone delivery<span class="track"><span class="fill" style="--w:68%"></span></span><time>17</time></li>
+            <li>Delivery robots<span class="track"><span class="fill" style="--w:68%"></span></span><time>17</time></li>
+          </ul>
+          <p class="cs-caption">Total score out of 25. Each idea was rated 1 to 5 on customer impact, feasibility, innovation, commercial viability and scalability.</p>
+        </div>
+        <div class="cs-cards two">
+          <article class="cs-card"><h3>Why it won</h3><p>It was the only idea that fixed both root causes: failed last-mile delivery and a poor digital experience.</p></article>
+          <article class="cs-card"><h3>Why the others lost</h3><p>The smart mailbox and communal pod worked, but needed hardware, installation and council approvals. Drones and robots scored 2 out of 5 on feasibility.</p></article>
+        </div>
+      </section>
+
+      <section class="cs-section" id="shape">
+        <p class="eyebrow label">Shape</p>
+        <h2 class="h2">Give the idea <em>a spine</em></h2>
+        <p class="cs-text">With the concierge chosen, we needed to give it some character, a context and a first business logic. At this point it was still pitched as an Australia Post product, embedded in the MyPost app.</p>
+        <div class="cs-media">
+          <div class="cs-block">
+            <span class="cs-tag">Brand archetype: the Hero</span>
+            <p class="cs-quote">“We know it’s been broken. We fixed it.”</p>
+            <ul class="cs-text">
+              <li><strong>Core desire:</strong> transform one of Australia’s most frustrating everyday experiences into one of its most seamless.</li>
+              <li><strong>Fear:</strong> falling short of its promises, overhyping what the AI can do and disappointing the customers it set out to rescue.</li>
+              <li><strong>Voice:</strong> confident and empowering, in clear, action-oriented language.</li>
+              <li><strong>Inspired by:</strong> Nike, Dyson and Qantas.</li>
+            </ul>
+          </div>
+          <img loading="lazy" src="../assets/postie/archetype-phone.jpg" width="366" height="721" alt="Postie app screen showing an issue-detected alert">
+        </div>
+        <div class="cs-cards two">
+          <article class="cs-card"><h3>Do</h3><ul><li>Acknowledge past failures honestly</li><li>Celebrate customer empowerment</li><li>Back claims with measurable outcomes</li></ul></article>
+          <article class="cs-card"><h3>Don’t</h3><ul><li>Use passive or corporate language</li><li>Overpromise AI capabilities</li><li>Minimise past failures</li></ul></article>
+        </div>
+        <div class="cs-cards two">
+          <article class="cs-card"><h3>Concept statement</h3><p>Postie is not a patch on a broken system. It is a bold reimagining of what Australia Post’s digital experience can and should be: an AI delivery concierge that detects issues before they occur, speaks plain English at every stage, and offers instant self-serve resolution at the tap of a button.</p></article>
+          <article class="cs-card"><h3>First business model</h3><ul><li>Lower operating costs from fewer failed deliveries and redelivery attempts</li><li>Lower inbound customer service costs</li><li>Possible B2B licensing of the technology to retail partners</li></ul></article>
+        </div>
+        <p class="cs-big-quote">“Your parcel. Your control. Every time.”</p>
+        <div class="cs-block">
+          <h3 class="cs-sub">Why the window is open now</h3>
+          <div class="cs-cards">
+            <article class="cs-card"><h3>1 to 2 years</h3><ul><li>AI and chatbots go mainstream; the tools to build a digital concierge are accessible now.</li><li>Expectations rise: customers now benchmark Australia Post against Uber Eats.</li><li>Letter mail keeps declining; new revenue from parcels and digital services grows urgent.</li></ul></article>
+            <article class="cs-card"><h3>3 to 5 years</h3><ul><li>Autonomous delivery vehicles become commercially viable.</li><li>Smart homes go mainstream; delivery could plug straight into the ecosystem.</li><li>Amazon Logistics and DHL compete harder, so differentiate on community trust, not speed or price.</li></ul></article>
+            <article class="cs-card"><h3>6 to 10 years</h3><ul><li>Drone delivery becomes a mainstream channel, helping with rural distances.</li><li>Urban densification makes communal parcel infrastructure a baseline expectation.</li><li>An aging population increases demand for home-based services.</li></ul></article>
+          </div>
+          <p class="cs-text">The short term demands immediate digital investment. The medium term needs bold infrastructure decisions. The long term rewards whoever repositions the postal service as a trusted community services platform, not just a delivery company.</p>
+        </div>
+      </section>
+
+      <section class="cs-section" id="propose">
+        <p class="eyebrow label">Propose</p>
+        <h2 class="h2">From concept <em>to business</em></h2>
+        <p class="cs-text">The final proposal re-examined the evidence, then built the new service and its brand. It answers three questions: what is the existing organisation, what is the new service, and what does the reimagined organisation look like?</p>
+
+        <div class="cs-block">
+          <h3 class="cs-sub">1. The existing organisation: new evidence</h3>
+          <div class="cs-cards">
+            <article class="cs-card"><h3>4,319 Ombudsman complaints, 2021–22</h3><p>18% of all complaints the Commonwealth Ombudsman received that year, and consistently a top-five source.</p></article>
+            <article class="cs-card"><h3>7.6M households shopping online at peak</h3><p>Demand is growing faster than service quality, and missed deliveries are the central failure point.</p></article>
+            <article class="cs-card"><h3>The “card left” complaint</h3><p>Customers get a missed delivery card while home, with no knock. Australia Post has said the complaint volume is “not good enough”.</p></article>
+          </div>
+          <figure class="cs-fig">
+            <div class="cs-scroll">
+              <table class="cs-table">
+                <thead><tr><th scope="col"></th><th scope="col">Australia Post</th><th scope="col">DHL Express</th><th scope="col">FedEx</th><th scope="col">Couriers Please</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Real-time tracking</th><td>Basic</td><td>Advanced, every 15 minutes</td><td>Advanced</td><td>Standard</td></tr>
+                  <tr><th scope="row">Customer support</th><td>Limited, poor responsiveness</td><td>24/7 dedicated</td><td>24/7</td><td>Business hours</td></tr>
+                  <tr><th scope="row">Consumer-facing AI tools</th><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <figcaption>The market gap: nobody offers consumers an AI tool.</figcaption>
+          </figure>
+        </div>
+
+        <div class="cs-block">
+          <h3 class="cs-sub">2. The new service: designed end to end</h3>
+          <div class="cs-cards">
+            <article class="cs-card"><h3>Three segments</h3><p>Everyday online shoppers, small business owners and sellers, and rural and regional customers who often have no other carrier.</p></article>
+            <article class="cs-card"><h3>Two personas in action</h3><p>Sarah, 34, Sydney, redirects a parcel from a meeting in one tap. James, 52, Brisbane, gets ahead of a delay before a customer complains.</p></article>
+            <article class="cs-card"><h3>Four value pillars</h3><p>Real-time visibility, proactive problem resolution, customer control, and trust and reliability.</p></article>
+          </div>
+        </div>
+
+        <div class="cs-block">
+          <h3 class="cs-sub">The six-step customer journey</h3>
+          <p class="cs-text">The pivotal moment is step three: the alert arrives before the delivery fails, not a card after it.</p>
+          <ol class="cs-steps">
+            <li><strong>Order placed</strong>Postie links the parcel to the customer’s MyPost profile automatically.<em>Feels excited</em></li>
+            <li><strong>Parcel in transit</strong>AI monitors parcel progress and the driver’s route.<em>Feels reassured</em></li>
+            <li class="key"><strong>Risk detected</strong>The key moment. AI flags the risk and alerts the customer before the delivery fails.<em>Feels surprised</em></li>
+            <li><strong>Customer acts</strong>One tap redirects or reschedules. The driver is updated in real time.<em>Feels empowered</em></li>
+            <li><strong>Delivery attempt</strong>Postie tracks the final leg and sends an arrival notification.<em>Feels confident</em></li>
+            <li><strong>Parcel received</strong>Postie logs the outcome and updates the customer’s preference model.<em>Feels satisfied</em></li>
+          </ol>
+        </div>
+
+        <div class="cs-block">
+          <h3 class="cs-sub">3. The reimagined organisation: the brand and its rules</h3>
+          <div class="cs-cards two">
+            <article class="cs-card"><h3>Six heuristics govern every decision</h3><ul><li>Act before being asked</li><li>Clarity before complexity</li><li>Control always belongs to the customer</li><li>Zero friction at critical moments</li><li>Every delivery makes the next better</li><li>Trust is earned through consistency</li></ul></article>
+            <article class="cs-card"><h3>Five experience principles shape the tone</h3><ul><li>Invisible until needed, indispensable when it counts</li><li>Warmth without weakness</li><li>Always a step ahead</li><li>Designed for real life, not ideal conditions</li><li>The experience ends with confidence, not relief</li></ul></article>
+          </div>
+        </div>
+
+        <figure class="cs-fig">
+          <div class="cs-scroll">
+            <table class="cs-table">
+              <thead><tr><th scope="col"></th><th scope="col">Early work</th><th scope="col">Final proposal</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Positioning</th><td>An AI concierge embedded in the MyPost app, pitched as an Australia Post product.</td><td>An independent business that partners with and integrates into Australia Post.</td></tr>
+                <tr><th scope="row">Revenue</th><td>Lower operating and support costs, plus possible B2B licensing.</td><td>A B2B partnership fee, a premium consumer tier, an SMB dashboard subscription and data insights.</td></tr>
+                <tr><th scope="row">Personas</th><td>Sarah Johnson, 35, a marketing coordinator, and Juan Gonzalez, 39, an online clothing store owner.</td><td>Sarah, 34, a marketing manager in Sydney, and James, 52, a homewares seller in Brisbane, plus a rural and regional segment.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <figcaption>What changed between the early work and the final proposal.</figcaption>
+        </figure>
+
+        <div class="cs-block">
+          <h3 class="cs-sub">The solution: Postie acts before the failure</h3>
+          <div class="cs-media">
+            <ol class="cs-steps" style="grid-template-columns:1fr">
+              <li><strong>Detects</strong>AI monitors every parcel and driver route from the moment an order is placed. No setup.</li>
+              <li class="key"><strong>Alerts</strong>A plain-English warning arrives before the delivery fails, not a card after it.</li>
+              <li><strong>One tap</strong>Redirect to a parcel locker, reschedule, or message the driver. No phone queue.</li>
+            </ol>
+            <img loading="lazy" src="../assets/postie/solution-phone.jpg" width="470" height="470" alt="Postie alert on a phone offering to redirect a parcel">
+          </div>
+          <p class="cs-caption">Core: tracking and AI monitoring. Support: alerts and redirection. Enhanced: driver chat and learning.</p>
+        </div>
+
+        <div class="cs-block">
+          <h3 class="cs-sub">The brand: a hero with a human voice</h3>
+          <p class="cs-text">Postie takes its name from the familiar Australian word for a postal worker. The Hero archetype steps in where the system has failed: “We know it’s been broken. We fixed it.”</p>
+          <ul class="cs-swatches" aria-label="Brand palette">
+            <li style="--c:#0a4834">Forest <code>#0A4834</code></li>
+            <li style="--c:#166d38">Grove <code>#166D38</code></li>
+            <li style="--c:#ebe1cf">Parchment <code>#EBE1CF</code></li>
+            <li style="--c:#9f8151">Ochre <code>#9F8151</code></li>
+            <li style="--c:#f7f2e8">Cream <code>#F7F2E8</code></li>
+          </ul>
+          <figure class="cs-fig"><img loading="lazy" src="../assets/postie/type.png" width="1178" height="214" alt="Type pairing: Playfair Display for display, authority with warmth; Inter for body and UI, clear at small sizes"><figcaption>Playfair Display for display type, Inter for body and UI.</figcaption></figure>
+        </div>
+
+        <div class="cs-block">
+          <h3 class="cs-sub">The business: built to partner, not to replace</h3>
+          <p class="cs-text">Postie plugs into MyPost as a specialist layer, so Australia Post gets a consumer-facing AI experience without a costly internal rebuild.</p>
+          <div class="cs-media">
+            <div class="cs-cards two">
+              <article class="cs-card"><h3>Partnership fee</h3><p>B2B integration and white-label licence for Australia Post.</p></article>
+              <article class="cs-card"><h3>Premium tier</h3><p>Driver chat and personalisation for consumers.</p></article>
+              <article class="cs-card"><h3>SMB dashboard</h3><p>Analytics and exception reporting for small sellers.</p></article>
+              <article class="cs-card"><h3>Data insights</h3><p>Anonymised delivery analytics shared with Australia Post.</p></article>
+            </div>
+            <img loading="lazy" src="../assets/postie/business-phone.jpg" width="559" height="928" alt="Postie small-business dashboard on a phone">
+          </div>
+        </div>
+
+        <div class="cs-found">
+          <p class="label">How we’d measure success</p>
+          <p>Fewer failed deliveries, higher app engagement, fewer complaints and better post-delivery satisfaction.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <a class="to-top" href="#top" aria-label="Back to top">↑</a>
+  <a class="cs-back" href="../#work"><span>←</span> Back to all work</a>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+<script>
+// Back-to-top button appears once you are past the hero (plain JS, so it works even if GSAP fails to load)
+const toTop = document.querySelector(".to-top");
+// ...and the nav gets its backdrop once you leave the top
+const nav = document.querySelector(".nav");
+const syncScroll = () => { toTop.classList.toggle("show", scrollY > 800); nav.classList.toggle("scrolled", scrollY > 20); };
+addEventListener("scroll", syncScroll, { passive: true }); syncScroll();
+gsap.registerPlugin(ScrollTrigger);
+// Chapter rail: marks the current chapter, fills dots for chapters already read and grows the line to match
+const toc = document.querySelector(".cs-toc"), links = [...toc.querySelectorAll("a")];
+const mark = i => {
+  links.forEach((a, j) => {
+    a.classList.toggle("is-active", j === i);
+    a.classList.toggle("is-done", j < i);
+    j === i ? a.setAttribute("aria-current", "location") : a.removeAttribute("aria-current");
+  });
+  toc.style.setProperty("--p", i / (links.length - 1));
+};
+document.querySelectorAll(".cs-section[id]").forEach(s => {
+  const i = links.findIndex(a => a.hash === "#" + s.id);
+  if (i < 0) return; // sections outside the chapter list (e.g. the problem intro) don't move the rail
+  ScrollTrigger.create({ trigger: s, start: "top 40%", end: "bottom 40%", onToggle: self => self.isActive && mark(i) });
+});
+mark(0);
+// Reading-progress bar: tracks scroll position directly, so it's feedback rather than decoration
+gsap.to(".cs-progress", { scaleX: 1, ease: "none", scrollTrigger: { start: 0, end: "max", scrub: true } });
+
+// Quiet motion: short fades with no overshoot, so the content leads.
+gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", () => {
+  const rise = { autoAlpha: 0, y: 20, duration: .5, ease: "power3.out", clearProps: "transform,opacity,visibility" };
+  const onScroll = el => ({ trigger: el, start: "top 88%" });
+  // Only direct children of each section, so nothing animates twice
+  gsap.utils.toArray(".cs-section > :not(.cs-cards)").forEach(el => gsap.from(el, { ...rise, scrollTrigger: onScroll(el) }));
+  gsap.utils.toArray(".cs-section > .cs-cards, .cs-stats").forEach(g => gsap.from(g.children, { ...rise, stagger: .08, scrollTrigger: onScroll(g) }));
+  // Score bars grow from zero; mood bars rise from the baseline
+  gsap.utils.toArray(".cs-bars").forEach(list => gsap.from(list.querySelectorAll(".fill"), {
+    scaleX: 0, duration: .8, ease: "power3.out", stagger: .05, scrollTrigger: onScroll(list) }));
+  gsap.from(".cs-mood .bar span", { scaleY: 0, duration: .8, ease: "power3.out", stagger: .06, scrollTrigger: onScroll(".cs-mood") });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dining App: Order Without the Guesswork | Ethan Hartzenberg</title>
+<meta name="description" content="An AI-assisted ordering app that replaces the paper menu, designed around Bill, a 62-year-old regular with mild arthritis.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pastyhippo-play.github.io/projects/dining.html">
+<meta property="og:title" content="Dining App: Order Without the Guesswork | Ethan Hartzenberg">
+<meta property="og:description" content="An AI-assisted ordering app that replaces the paper menu.">
+<meta property="og:image" content="https://pastyhippo-play.github.io/assets/thumb-dining.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=array@400&f[]=clash-display@600&display=swap">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body class="cs dining">
+<div class="cs-progress" aria-hidden="true"></div>
+<div class="page">
+  <nav class="nav" aria-label="Main">
+    <a class="logo array" href="../">E.H.</a>
+    <ul>
+      <li><a href="../#work">Work</a></li>
+      <li><a href="../#about">About</a></li>
+      <li><a href="../#contact">Contact</a></li>
+      <li><a href="../assets/resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+    </ul>
+  </nav>
+
+  <header class="cs-hero hero" id="top">
+    <p class="cs-kicker label">Case study · Human-centred design</p>
+    <h1 class="title reglo">DINING APP <span class="pill cw">ORDER WITHOUT THE GUESSWORK.</span></h1>
+    <p class="cs-lede">An AI-assisted ordering app that replaces the paper menu. It remembers what you like, keeps buttons big and clear, and puts a human one tap away. Designed, built as a Figma prototype and tested in three weeks.</p>
+    <ul class="cs-meta">
+      <li class="label">Designer <strong>Ethan Hartzenberg</strong></li>
+      <li class="label">Timeline <strong>3 weeks</strong></li>
+      <li class="label">Scope <strong>Research, personas, journey map, user flow, prototype, user testing</strong></li>
+    </ul>
+  </header>
+
+  <div class="cs-band stage">
+    <img src="../assets/dining/login.jpg" width="440" height="956" alt="Login screen with the Firestone kitchen and bar logo, mobile number and password fields">
+    <img src="../assets/dining/home-mains.jpg" width="440" height="956" alt="Home screen with a Request Staff button, suggested dishes, an order-again shortcut and the Mains menu">
+  </div>
+
+  <ul class="cs-stats" aria-label="The project at a glance">
+    <li><strong><span class="count">3</span> weeks</strong><span>from brief to presentation</span></li>
+    <li><strong><span class="count">3</span> screens</strong><span>Entree, Mains and Dessert</span></li>
+    <li><strong><span class="count">1</span> persona</strong><span>Bill, 62, designed around</span></li>
+    <li><strong><span class="count">1</span> test</strong><span>run remotely with an anonymous friend</span></li>
+  </ul>
+
+  <div class="cs-body">
+    <nav aria-label="Case study chapters">
+      <ol class="cs-toc">
+        <li><a href="#brief">The brief</a></li>
+        <li><a href="#understand">Understand</a></li>
+        <li><a href="#design">Design</a></li>
+        <li><a href="#test">Test and refine</a></li>
+      </ol>
+    </nav>
+
+    <main class="cs-main">
+      <section class="cs-section" id="brief">
+        <p class="eyebrow label">The brief</p>
+        <h2 class="h2">Replace the paper menu with an app <em>that helps people decide</em></h2>
+        <p class="cs-text">The brief was to design an AI-based app for ordering off a restaurant menu, running on a diner’s phone or a restaurant tablet. The AI engine and payments were out of scope, so the work focused on the ordering interface: Entree, Main and Dessert screens, an interactive prototype, a walkthrough test and a revision.</p>
+        <div class="cs-cards">
+          <article class="cs-card"><h3>Hard to decide</h3><p>Diners often struggle to decide what to eat.</p></article>
+          <article class="cs-card"><h3>Shared menus</h3><p>Health concerns, such as the move away from shared paper menus after COVID-19.</p></article>
+          <article class="cs-card"><h3>Costly to update</h3><p>Restaurants pay each time the menu or ingredients change.</p></article>
+        </div>
+        <div class="cs-block">
+          <h3 class="cs-sub">Three stages in three weeks</h3>
+          <ol class="cs-steps">
+            <li><strong>Understand</strong>Target demographics, research techniques and a persona to design for.</li>
+            <li><strong>Design</strong>A journey map, a user flow and an initial mockup with three key features.</li>
+            <li><strong>Test and refine</strong>A task-based test with no prior experience, findings and one targeted change.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="cs-section" id="understand">
+        <p class="eyebrow label">Understand · week one</p>
+        <h2 class="h2">Who is it for, <em>and what do they need?</em></h2>
+        <p class="cs-text">Before drawing any screens I worked out who the app is for and what they would need from it, so every later decision had something to be checked against.</p>
+        <div class="cs-block">
+          <h3 class="cs-sub">Target demographics</h3>
+          <div class="cs-cards four">
+            <article class="cs-card"><h3>Age groups</h3><ul><li><strong>Older adults (50+):</strong> often retirees and older community members, with lower digital literacy and physical limitations</li><li><strong>Middle-aged adults (30–50):</strong> familiar with mobile apps, may order for kids or family</li><li><strong>Young adults (18–30):</strong> high tech literacy, prioritise quick and convenient service</li></ul></article>
+            <article class="cs-card"><h3>Dietary</h3><ul><li>Vegan and vegetarian</li><li>Gluten free</li><li>Health conscious</li></ul></article>
+            <article class="cs-card"><h3>Accessibility</h3><ul><li>Visual impairments</li><li>Hearing impairments</li><li>Cognitive disabilities</li><li>Motor disabilities</li></ul></article>
+            <article class="cs-card"><h3>Cultural</h3><ul><li>Multilingual support</li><li>Visual-based ordering</li></ul></article>
+          </div>
+        </div>
+        <div class="cs-block">
+          <h3 class="cs-sub">Research techniques</h3>
+          <div class="cs-cards four">
+            <article class="cs-card"><h3>User interviews</h3><p>Understand dining behaviours, preferences, pain points and accessibility needs.</p></article>
+            <article class="cs-card"><h3>Surveys and questionnaires</h3><p>Collect broader quantitative data about demographics, device usage, preferred ordering methods and dietary restrictions.</p></article>
+            <article class="cs-card"><h3>Personas and empathy map</h3><p>Build fictional but realistic representations of core user types.</p></article>
+            <article class="cs-card"><h3>Stakeholder interview</h3><p>Understand business goals, constraints and operational needs.</p></article>
+          </div>
+        </div>
+        <div class="cs-block">
+          <h3 class="cs-sub">Meet Bill</h3>
+          <div class="cs-cards">
+            <article class="cs-card"><h3>Bill, 62</h3><p>Retired · moderate tech comfort · mild arthritis.</p><p>Bill is a long-time local and regular visitor at a workers club, often meeting up with mates or attending events. Since retiring, he enjoys social lunches and community dinners. He’s not tech-savvy but owns a smartphone and uses it for basic tasks like messaging, calls and reading news.</p></article>
+            <article class="cs-card"><h3>Goals</h3><ul><li>Enjoy a smooth, social dining experience without feeling rushed</li><li>Easily browse the menu without needing to squint or scroll too much</li><li>Trust the app’s food suggestions without worrying about dietary triggers</li><li>Avoid long queues or awkwardness when ordering in person</li></ul></article>
+            <article class="cs-card"><h3>Needs and expectations</h3><ul><li>Simple, large-button interface with clear icons and high-contrast visuals</li><li>AI food recommendations tailored to dietary needs and past orders</li><li>Voice ordering or read-aloud to support declining vision</li><li>A “regulars” menu or favourites for quick reordering</li><li>Friendly tone and clear confirmations that the order went through</li><li>An optional help or staff-assistance button in the app</li></ul></article>
+          </div>
+        </div>
+        <div class="cs-found"><p class="label">What I found</p><p>The design problem is less about food and more about confidence. A first-time, low-tech user with limited dexterity needs big targets, familiar choices and a way to ask a human.</p></div>
+      </section>
+
+      <section class="cs-section" id="design">
+        <p class="eyebrow label">Design · week two</p>
+        <h2 class="h2">Journey, flow <em>and the first mockup</em></h2>
+        <p class="cs-text">With Bill in mind I mapped how he would move from hearing about the app to using it on every visit, then designed the home screen around the moments where he would struggle.</p>
+        <figure class="cs-fig">
+          <div class="cs-scroll">
+            <table class="cs-table">
+              <thead><tr><th scope="col"></th><th scope="col">Awareness</th><th scope="col">Consideration</th><th scope="col">Acquisition</th><th scope="col">Service</th><th scope="col">Loyalty</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">User actions</th><td>Hears about the app from a staff member or club newsletter</td><td>Observes others using it, thinks about trying it</td><td>Scans QR code or downloads app, begins using it</td><td>Orders using filters (e.g. gluten free), reviews suggestions</td><td>Uses app on future visits, recommends to friends</td></tr>
+                <tr><th scope="row">Goals</th><td>Stay included and up to date without feeling overwhelmed by new tools</td><td>Hopes the app is friendly and doesn’t make him feel inadequate or embarrassed</td><td>Feel capable of ordering independently and with confidence</td><td>Enjoy his meal without confusion, stress or relying on others</td><td>A sense of routine and ease he can count on</td></tr>
+                <tr><th scope="row">Thoughts</th><td>“I’m not sure if I’ll be able to use this”</td><td>“If they can use it, maybe I can too.”</td><td>“Please let this be simple and not require a login”</td><td>“That was easier than I expected. I like that it remembers my preferences”</td><td>“Glad I didn’t have to start from scratch each time”</td></tr>
+                <tr><th scope="row">Pain points</th><td>Intimidated by technology; doesn’t want to be left behind</td><td>Nervous about making mistakes in public</td><td>Struggles with small text and buttons; arthritis makes tapping harder</td><td>Needs visual clarity and confirmation that the order was successful</td><td>Might forget how to use the app over time</td></tr>
+                <tr><th scope="row">Opportunities</th><td>Staff recommendations; posters and flyers with QR codes and simple language</td><td>Optional onboarding tutorial; encourage peer use or staff support</td><td>Accessibility-first UI; dietary filters; guest login</td><td>Large, clear confirmation screen; simple reordering; visual order tracking</td><td>“Order again” feature; small loyalty perks; friendly reminders</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <figcaption>Journey map for Bill, from first hearing about the app to using it on every visit.</figcaption>
+        </figure>
+        <div class="cs-block">
+          <h3 class="cs-sub">User flow: a simple order</h3>
+          <ol class="cs-flow">
+            <li>User opens app</li>
+            <li>Diner logs in</li>
+            <li>Home screen with recommendations and Entree, Mains and Dessert</li>
+            <li>Menu selected</li>
+            <li>Add to cart</li>
+            <li>Confirm items</li>
+            <li class="muted">Payment (out of scope)</li>
+          </ol>
+        </div>
+        <div class="cs-block">
+          <h3 class="cs-sub">How the home screen solves the problem</h3>
+          <ol class="cs-steps">
+            <li><strong>Suggested for you / order it again</strong>Supports memory and routine. Reduces cognitive load and makes for easy, low-effort decisions.</li>
+            <li class="key"><strong>Request staff button</strong>Confidence and independence. If diners run into trouble or prefer human help, this button ensures they aren’t stuck.</li>
+            <li><strong>Large, clear buttons</strong>Visual clarity and generous tap targets, which help with arthritis and fine motor control.</li>
+          </ol>
+        </div>
+        <figure class="cs-fig">
+          <div class="cs-phones">
+            <img loading="lazy" src="../assets/dining/home-entree.jpg" width="440" height="956" alt="Home screen with the Entree tab open">
+            <img loading="lazy" src="../assets/dining/home-mains.jpg" width="440" height="956" alt="Home screen with the Mains tab open">
+            <img loading="lazy" src="../assets/dining/home-dessert.jpg" width="440" height="956" alt="Home screen with the Dessert tab open, shown to a guest">
+          </div>
+          <figcaption>The home screen gives immediate access to Entree, Mains and Dessert, with filters for gluten free and vegan.</figcaption>
+        </figure>
+        <figure class="cs-fig">
+          <div class="cs-phones">
+            <img loading="lazy" src="../assets/dining/side-menu.jpg" width="440" height="956" alt="Side menu with large Menu, Special Requirements and Settings buttons">
+            <img loading="lazy" src="../assets/dining/settings.png" width="440" height="956" alt="App settings with a Large Text toggle and a language picker">
+          </div>
+          <figcaption>Beyond the menu: a side menu with large targets for special requirements, and settings with a large-text toggle and language choice.</figcaption>
+        </figure>
+        <div class="cs-found"><p class="label">What I found</p><p>Designing for one specific person made the trade-offs easy. Familiar suggestions, a visible human fallback and generous tap targets each answer a pain point from the journey map.</p></div>
+      </section>
+
+      <section class="cs-section" id="test">
+        <p class="eyebrow label">Test and refine · week three</p>
+        <h2 class="h2">One tester, <em>one targeted change</em></h2>
+        <p class="cs-text">I handed the prototype to someone who had never seen it and watched what they did, then changed the one thing that made them hesitate.</p>
+        <div class="cs-block">
+          <h3 class="cs-sub">How the test worked</h3>
+          <ol class="cs-steps four">
+            <li><strong>Introduction</strong>I gave an anonymous friend a link to the Figma prototype, so I could watch their actions and discuss their findings.</li>
+            <li><strong>Preparation</strong>They were asked to log in to the app and put a chicken parmigiana in the cart.</li>
+            <li><strong>Interaction</strong>They had time to perform the task with no prior experience of the app.</li>
+            <li><strong>Discussion</strong>We talked through their experience and whether they ran into any issues.</li>
+          </ol>
+        </div>
+        <div class="cs-block">
+          <h3 class="cs-sub">Findings</h3>
+          <p class="cs-text">Each step was checked against the cognitive walkthrough questions.</p>
+          <div class="cs-cards">
+            <article class="cs-card"><h4>Passed</h4><h3>Does the user know what to do at this stage?</h3><p>“Instructions were clear and I’ve used ordering apps like this in the past.”</p></article>
+            <article class="cs-card"><h4>Passed</h4><h3>Does the user know they did the right thing?</h3><p>“Yes, because the thing I wanted was right in front of me and was clear to see.”</p></article>
+            <article class="cs-card"><h4>Passed</h4><h3>Does the action match the outcome they expect?</h3><p>“It’s expected from an app that you are ordering food from. You click on the food you want and expect that you’re able to add it to the cart.”</p></article>
+          </div>
+          <article class="cs-card cs-win" data-label="Needs work"><h3>Did they see that the action worked?</h3><p>At first the tester didn’t see the “added to cart” pop-up that appears after pressing Add to cart, but was able to get to that point quickly and easily.</p></article>
+        </div>
+        <div class="cs-media">
+          <div class="cs-block">
+            <h3 class="cs-sub">Changes made</h3>
+            <p class="cs-text">After testing, I was happy with the layout of the app and the visual clarity of its elements.</p>
+            <p class="cs-text">The main change was the clarity of the “added to cart” pop-up, along with a longer delay before it returns to the home screen.</p>
+            <p class="cs-text">This gives the user firmer confirmation and increases their confidence in their actions.</p>
+          </div>
+          <div class="cs-overlay">
+            <img loading="lazy" src="../assets/dining/item.jpg" width="460" height="956" alt="Item screen for the Parmigiana Schnitzel with choices, quantity and an Add to cart button">
+            <img class="toast" loading="lazy" src="../assets/dining/added-toast.png" width="238" height="94" alt="Revised confirmation: Added to Cart! with a tick">
+          </div>
+        </div>
+        <div class="cs-block">
+          <span class="cs-tag">Worth knowing</span>
+          <p class="cs-quote">This was a single walkthrough with one tester who had no prior experience of the app. The result is a clear steer on the confirmation message, not proof about every user group the persona covers.</p>
+        </div>
+        <div class="cs-found"><p class="label">What I found</p><p>The layout held up on first contact. What a new user needed was firmer feedback after acting, so the fix was a clearer, longer-lasting “added to cart” message rather than a redesign.</p></div>
+        <p class="cs-big-quote">Order without the guesswork.</p>
+      </section>
+    </main>
+  </div>
+
+  <a class="to-top" href="#top" aria-label="Back to top">↑</a>
+  <a class="cs-back" href="../#work"><span>←</span> Back to all work</a>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+<script>
+// Back-to-top button appears once you are past the hero (plain JS, so it works even if GSAP fails to load)
+const toTop = document.querySelector(".to-top");
+// ...and the nav gets its backdrop once you leave the top
+const nav = document.querySelector(".nav");
+const syncScroll = () => { toTop.classList.toggle("show", scrollY > 800); nav.classList.toggle("scrolled", scrollY > 20); };
+addEventListener("scroll", syncScroll, { passive: true }); syncScroll();
+gsap.registerPlugin(ScrollTrigger);
+// Chapter rail: marks the current chapter, fills dots for chapters already read and grows the line to match
+const toc = document.querySelector(".cs-toc"), links = [...toc.querySelectorAll("a")];
+const mark = i => {
+  links.forEach((a, j) => {
+    a.classList.toggle("is-active", j === i);
+    a.classList.toggle("is-done", j < i);
+    j === i ? a.setAttribute("aria-current", "location") : a.removeAttribute("aria-current");
+  });
+  toc.style.setProperty("--p", i / (links.length - 1));
+};
+document.querySelectorAll(".cs-section[id]").forEach(s => {
+  const i = links.findIndex(a => a.hash === "#" + s.id);
+  if (i < 0) return;
+  ScrollTrigger.create({ trigger: s, start: "top 40%", end: "bottom 40%", onToggle: self => self.isActive && mark(i) });
+});
+mark(0);
+gsap.to(".cs-progress", { scaleX: 1, ease: "none", scrollTrigger: { start: 0, end: "max", scrub: true } });
+
+// Quiet motion: short fades with no overshoot, so the content leads.
+gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", () => {
+  const rise = { autoAlpha: 0, y: 20, duration: .5, ease: "power3.out", clearProps: "transform,opacity,visibility" };
+  const onScroll = el => ({ trigger: el, start: "top 88%" });
+  gsap.utils.toArray(".cs-section > :not(.cs-cards)").forEach(el => gsap.from(el, { ...rise, scrollTrigger: onScroll(el) }));
+  gsap.utils.toArray(".cs-section > .cs-cards, .cs-stats").forEach(g => gsap.from(g.children, { ...rise, stagger: .08, scrollTrigger: onScroll(g) }));
+  gsap.utils.toArray(".count").forEach(el => gsap.from(el, { textContent: 0, snap: { textContent: 1 }, duration: 1, ease: "power2.out", scrollTrigger: onScroll(el) }));
+});
+</script>
+</body>
+</html>
